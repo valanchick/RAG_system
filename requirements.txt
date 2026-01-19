@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+transformers
+accelerate
+bitsandbytes
+sentence-transformers
+clearml
+streamlit

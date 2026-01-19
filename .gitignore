@@ -1,0 +1,25 @@
+# Виртуальное окружение (САМОЕ ВАЖНОЕ)
+venv/
+.venv/
+env/
+
+# Python мусор
+__pycache__/
+*.pyc
+
+# Данные и базы (их не хранят в коде)
+data/
+vector_store_db/
+faiss_index/
+
+# Модели (слишком тяжелые)
+*.bin
+*.pt
+*.pth
+*.safetensors
+models/
+
+# Среда разработки
+.idea/
+.vscode/
+.env
